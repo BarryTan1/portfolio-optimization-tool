@@ -41,3 +41,28 @@ matplotlib
 yfinance
 
 Jupyter Notebook
+
+## Roadmap
+
+### Phase 1 – Portfolio Construction
+- [ ] Retrieve historical market data
+- [ ] Calculate asset returns
+- [ ] Calculate portfolio expected return
+- [ ] Calculate portfolio volatility
+- [ ] Compute Sharpe Ratio
+- [ ] Plot Efficient Frontier
+
+### Phase 2 – Portfolio Risk Analytics
+- [ ] Correlation Matrix
+- [ ] Maximum Drawdown
+- [ ] Value-at-Risk (VaR)
+- [ ] Risk Contribution Analysis
+
+### Phase 3 – Institutional Portfolio Analytics
+- [ ] Portfolio Rebalancing
+- [ ] Performance Attribution
+- [ ] Factor Exposure Analysis
+
+### Phase 4 – AI for Investment Analytics
+- [ ] AI-generated portfolio insights
+- [ ] Natural language portfolio reports
